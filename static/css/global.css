@@ -56,14 +56,16 @@ a:hover {
   font-size: 1.3em;
   display: inline-block;
   font-family: "Zodiak";
-  border-bottom: 1px solid;
+  border-bottom: none;
+  text-decoration: underline 2px;
+  text-underline-offset: 0.3em;
   font-weight: 700;
   color: var(--color-text);
   line-height: 1.2;
 }
 
 #posts li a:hover {
-  border: none;
+  text-decoration: none;
 }
 
 #posts li span {
