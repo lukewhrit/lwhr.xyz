@@ -18,8 +18,14 @@ hr {
   margin-top: 1.4em;
 }
 
+.twofig {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+
 img {
-  max-width: 400px;
+  width: 100%;
   vertical-align: text-bottom;
 }
 
@@ -61,7 +67,7 @@ p:empty {
   display: none;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2 {
   background-color: var(--color-text);
   color: var(--color-bg);
   display: inline-block;
@@ -73,8 +79,7 @@ h1, h2, h3, h4, h5, h6 {
   text-align: center;
 }
 
-h1:first-child, h2:first-child, h3:first-child, h4:first-child, h5:first-child,
-h6:first-child {
+h1:first-child, h2:first-child {
   margin-top: 0;
 }
 
@@ -202,32 +207,36 @@ figcaption {
 
 table {
   width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85em;
 }
 
 table pre {
   white-space: pre-wrap;
 }
 
+/* Interior lines only: no outer border, no fills */
 th, td {
-  font-size: 1em;
-  padding: 0.7em;
-  border: 1px solid #e6e6e6;
-  line-height: 1.4;
+  padding: 0.35em 0.6em;
+  border: 0;
+  line-height: 1.35;
 }
 
-thead tr, tfoot tr {
-  background-color: #f5f5f5;
+th + th, td + td {
+  border-left: 1px solid #e6e6e6;
 }
 
-thead th, thead td, tfoot th, tfoot td {
-  font-size: 0.9em;
-  padding: 0.77778em;
+tr + tr td,
+tbody tr:first-child td {
+  border-top: 1px solid #e6e6e6;
 }
 
-thead th code, thead td code, tfoot th code, tfoot td code {
-  background-color: #fff;
+thead th {
+  font-weight: 600;
+  text-align: left;
+  vertical-align: bottom;
 }
 
-tbody tr {
-  background-color: #fff;
+tbody tr:first-child td {
+  border-top-color: #bbb;
 }
