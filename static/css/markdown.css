@@ -19,7 +19,7 @@ hr {
 }
 
 img {
-  max-width: 400px;
+  width: 100%;
   vertical-align: text-bottom;
 }
 
