@@ -11,6 +11,12 @@
   <link rel="stylesheet" href="/css/normalize.css" />
   <link rel="stylesheet" href="/css/global.css" />
 
+  {{- /* Render content first so the passthrough hook can flag pages that use math */ -}}
+  {{- $noop := .WordCount -}}
+  {{- if .Store.Get "hasMath" }}
+  <link rel="stylesheet" href="/katex/katex.min.css" />
+  {{- end }}
+
   <script defer src="https://umami.lwhr.xyz/script.js" data-website-id="35a71211-5f62-4b78-96cc-c3d8600b4989"></script>
 
   {{ with .OutputFormats.Get "rss" -}}

@@ -1,0 +1,19 @@
+{{- /*
+  Server-side LaTeX rendering via KaTeX (Hugo's transform.ToMath).
+  Only active on pages with `math: true` in front matter, so stray dollar
+  signs in other posts (e.g. "$45 ... $15") are left as plain text.
+*/ -}}
+{{- if .Page.Params.math -}}
+  {{- $opts := dict "displayMode" (eq .Type "block") "output" "htmlAndMathml" -}}
+  {{- with try (transform.ToMath .Inner $opts) -}}
+    {{- with .Err -}}
+      {{- errorf "Unable to render math %q in %s: %s" $.Inner $.Position . -}}
+    {{- else -}}
+      {{- .Value -}}
+      {{- $.Page.Store.Set "hasMath" true -}}
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- $d := cond (eq .Type "block") "$$" "$" -}}
+  {{- print $d .Inner $d -}}
+{{- end -}}
