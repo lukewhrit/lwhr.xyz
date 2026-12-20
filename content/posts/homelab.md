@@ -1,5 +1,5 @@
 ---
-title: "My first homelab"
+title: "Building my first homelab"
 date: 2026-09-01
 ---
 

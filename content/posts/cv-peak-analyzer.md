@@ -1,10 +1,10 @@
 ---
 title: "Doing batch analysis of electrochemistry readings"
-date: 2026-12-19
+date: 2026-04-17
 math: true
 ---
 
-Back in April 2026, one of my friends at WPI was assigned a lab project for CH 1040. It involved manually importing cyclic voltammetry data from the lab equipment into Excel and then cleaning that data, graphing it, then fitting tangent lines and annotating peak heights and stuff like that.
+One of my friends at WPI was assigned a lab project for CH 1040. It involved manually importing cyclic voltammetry data from the lab equipment into Excel and then cleaning that data, graphing it, then fitting tangent lines and annotating peak heights and stuff like that.
 
 He also left the assignment to be done with just a few hours left before it was due, without realizing that annotating lab readings from 20 experiments could take more than a few hours to get done, especially in Excel.
 
@@ -13,6 +13,8 @@ At the same time, I had recently declared a double major in Data Science and was
 I was excited about all of the new tools that I was learning and the ways that I could apply these new techniques to real life. Watching him struggle to do the analysis using Excel and knowing how easily I could do it Python, I offered to help him out.
 
 I was not really able to understand the project from a chemistry background, so I used Claude AI a lot during development to help bridge that gap and put the project together.
+
+This project is available on Github: [lukewhrit/cv-peak-analyzer](https://github.com/lukewhrit/cv-peak-analyzer).
 
 ## What the data looked like
 

@@ -22,7 +22,8 @@ html {
 body {
   color: var(--color-text);
   margin: 0 auto;
-  width: 70%;
+  width: 90%;
+  max-width: 1000px;
   height: 100%;
   line-height: 1.6;
   padding: 4rem 1rem;
@@ -147,7 +148,7 @@ footer {
 
 @media screen and (max-width: 980px) {
   body {
-    width: 80%;
+    width: 90%;
     padding: 3rem 0.75rem;
   }
 
